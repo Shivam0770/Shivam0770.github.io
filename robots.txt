@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://SITE_URL/sitemap.xml
+Sitemap: https://shivam0770.github.io/sitemap.xml
